@@ -1,0 +1,1 @@
+Set up dedicated pages for each specific interface in the app here.
