@@ -1,3 +1,5 @@
+**Author(s)**:  Brian Nguyen
+
 1. Home 
 1. Glossary and Definitions
 1. References
