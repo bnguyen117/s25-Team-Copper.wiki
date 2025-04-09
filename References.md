@@ -1,3 +1,6 @@
+**Author(s)**:  Brian Nguyen
+
+
 [1]	“The Fed – Consumer Credit – G.19,” Federalreserve.gov, Dec. 31, 1999.  https://www.federalreserve.gov/releases/g19/HIST/cc_hist_memo_levels.html  
 
 [2]	S. Chernikoff, “How are college costs adding up these days and how much has tuition risen? Graphics explain,” USA Today, Apr. 18. 2024. https://www.usatoday.com/story/news/education/2024/04/18/college-tuition-costs-graphics/73347491007/  
