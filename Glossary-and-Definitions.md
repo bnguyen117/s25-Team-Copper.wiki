@@ -1,3 +1,5 @@
+**Author(s)**:  Brian Nguyen
+
 **Annual Inflation Rate**: The percentage increase in the cost of goods over the course of a year. 
 
 **APR (Annual Percentage Rate)**: The annual rate charged for borrowing money as a percentage of the total borrowed amount. 
