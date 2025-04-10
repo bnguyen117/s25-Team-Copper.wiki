@@ -5,6 +5,8 @@
 ### [[References|References]]
 
 ## Processes
+[[Budget Creation|Budget-Creation]]  
+[[Budget Transactions|Budget-Transactions]]  
 
 ## Interfaces
 [[Login|Login-Page]]  
@@ -17,3 +19,5 @@
 [[Community|Community-Page]]  
 
 ## Tasks
+[[Budget Customization|Budget-Customization]]  
+[[Budget Visualization|Budget-Visualization]]  
