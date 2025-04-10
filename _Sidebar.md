@@ -8,7 +8,7 @@
 <summary><h2>Processes</h2></summary>
 
    [[Budget Creation|Budget-Creation]]  
-   [[Budget Transactions|Budget-Transactions]]  
+   [[Budget Transactions|Budget-Transactions]]
 </details>
 
 <details open>
@@ -21,12 +21,12 @@
    [[Finance|Finance-Page]]  
    [[What-If Analysis|What‐If-Analysis-Page]]  
    [[Rewards|Rewards-Page]]  
-   [[Community|Community-Page]]  
+   [[Community|Community-Page]]
 </details>
 
 <details open>
 <summary><h2>Tasks</h2></summary>
 
    [[Budget Customization|Budget-Customization]]  
-   [[Budget Visualization|Budget-Visualization]]  
+   [[Budget Visualization|Budget-Visualization]]
 </details>
