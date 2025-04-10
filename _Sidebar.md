@@ -1,19 +1,19 @@
 # CreditTrax Wiki
-### [Home](https://github.com/bnguyen117/s25-Team-Copper/wiki)
-### [Table of Contents](https://github.com/bnguyen117/s25-Team-Copper/wiki/Table-of-Contents)
-### [Glossary and Definitions](https://github.com/bnguyen117/s25-Team-Copper/wiki/Glossary-and-Definitions)
-### [References](https://github.com/bnguyen117/s25-Team-Copper/wiki/References)
+### [[Home]]
+### [[Table of Contents|Table-of-Contents]]
+### [[Glossary and Definitions|Glossary-and-Definitions]]
+### [[References|References]]
 
 ## Processes
 
 ## Interfaces
-* [Login](https://github.com/bnguyen117/s25-Team-Copper/wiki/Login-Page)
-* [Registration](https://github.com/bnguyen117/s25-Team-Copper/wiki/Registration-Page)
-* [Account Settings](https://github.com/bnguyen117/s25-Team-Copper/wiki/Account-Settings-Page)
-* [Financial Dashboard](https://github.com/bnguyen117/s25-Team-Copper/wiki/Financial-Dashboard-Page)
-* [Finance](https://github.com/bnguyen117/s25-Team-Copper/wiki/Finance-Page)
-* [What-If Analysis](https://github.com/bnguyen117/s25-Team-Copper/wiki/What%E2%80%90If-Analysis-Page)
-* [Rewards]()
-* [Community]()
+* [[Login|Login-Page]]
+* [[Registration|Registration-Page]]
+* [[Account Settings]|Account-Settings-Page]]
+* [[Financial Dashboard|Financial-Dashboard-Page]]
+* [[Finance|Finance-Page]]
+* [[What-If Analysis|What‐If-Analysis-Page]]
+* [[Rewards|Rewards-Page]]
+* [[Community|Community-Page]]
 
 ## Tasks
