@@ -1,4 +1,4 @@
-Author(s): Erika Andrade
+**Author(s)**: Erika Andrade
 
 Welcome to the **Login Page** guide for CreditTrax!
 
