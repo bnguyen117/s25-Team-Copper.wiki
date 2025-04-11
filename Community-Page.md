@@ -1,6 +1,6 @@
 Community Page 
 
-Author(s): Indumathi Monson
+**Author(s)**: Indumathi Monson
 
 This page explains how the Community feature works in the app.
 
