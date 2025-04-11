@@ -2,7 +2,11 @@
 
 # Finance Page
 
-Tools for managing debts, transactions, goals, and AI-assisted budgeting.
+Tools for managing budget, debts, transactions, and goals with AI chatbot guidance.
+
+## Budget Management
+
+Explain how users can set, track, and manage their monthly budget.
 
 ## Debt Management
 
@@ -18,4 +22,4 @@ Explain how users can set, track, and manage their financial goals.
 
 ## AI Budgeting Assistance
 
-Guide users on how to use the AI budgeting chat feature.
+Guide users on how to use the AI budgeting chatbot feature.
