@@ -1,4 +1,4 @@
-**Author(s):** Josh Martin, Smit Dalia
+**Author(s):** Smit Dalia
 
 💰 **Welcome to the Budget Creation guide for CreditTrax!**
 ***
