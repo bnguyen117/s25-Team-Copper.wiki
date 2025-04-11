@@ -4,7 +4,7 @@ Author(s): Indumathi Monson
 
 This page explains how the Community feature works in the app.
 
-Features
+**Features** :
 
 - Users can search for friends by name, display name, or email
 - Friend requests can be sent, accepted, or declined
