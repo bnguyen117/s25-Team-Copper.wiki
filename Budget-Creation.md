@@ -4,7 +4,6 @@
 This page explains how users can create, manage, and optimize budgets using either manual entry or the AI assistant Budget Bot, to build strong financial habits.
 
 ✨ **What is Budget Creation?**
-
 Budget creation is a core feature in CreditTrax that helps users understand, plan, and take control of their finances. 
 Users can choose to:
 * Create a budget manually
