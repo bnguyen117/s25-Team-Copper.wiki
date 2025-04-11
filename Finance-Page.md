@@ -2,19 +2,19 @@
 
 # Finance Page
 
-Add stuff about finance page here.  Maybe have each feature/interface in page as a section.
+Tools for managing debts, transactions, goals, and AI-assisted budgeting.
 
 ## Debt Management
 
-Describe how users can set, track, and manage their debts.
+Explain how users can set, track, and manage their debts.
 
 ## Debt Transactions
 
-Describe how users can set, track, and manage their debt transactions.
+Explain how users can set, track, and manage their debt transactions.
 
 ## Financial Goal Management
 
-Describe how users can set, track, and manage their financial goals.
+Explain how users can set, track, and manage their financial goals.
 
 ## AI Budgeting Assistance
 
