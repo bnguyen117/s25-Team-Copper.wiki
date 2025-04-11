@@ -1,6 +1,6 @@
 **Author(s):**  Brian Nguyen, Darrick Allen
 
-# Financial Dashboard
+# Finance Page
 
 Add stuff about finance page here.  Maybe have each feature/interface in page as a section.
 
