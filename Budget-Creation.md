@@ -25,3 +25,8 @@ Let Budget Bot guide your budgeting process:
 * Helps reduce waste and improve savings habits
 * All suggestions are editable before saving
 
+🙋 Who is This For?
+* Young adults ages 18 to 34
+* Students, grads, and young professionals
+* Anyone looking to start budgeting with or without prior experience
+* Users who want help making smarter money decisions
