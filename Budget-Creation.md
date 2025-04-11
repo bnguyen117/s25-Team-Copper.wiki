@@ -11,15 +11,15 @@ Users can choose to:
 
 Whether planning monthly expenses or long-term savings, CreditTrax makes budgeting simple and effective.
 
-🧠 ___**_Budgeting Methods_**___
+🧠 **Budgeting Methods**
 🔹 Manual Budgeting:
 Perfect for users who prefer full control:
 * Enter income and expenses by category
 * Allocate funds based on personal priorities
 * Use the 50/30/20 rule or create a custom strategy
 
-🤖** AI Budgeting with Budget Bot**
-* Let Budget Bot guide your budgeting process:
+🤖 **AI Budgeting with Budget Bot**
+Let Budget Bot guide your budgeting process:
 * Analyzes your income, expenses, and financial goals
 * Suggests optimized spending categories
 * Helps reduce waste and improve savings habits
