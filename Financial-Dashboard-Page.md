@@ -1,3 +1,3 @@
-Author(s):  Brian Nguyen
+**Author(s)**:  Brian Nguyen
 
 Add Financial Dashboard stuff here.
