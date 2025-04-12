@@ -1,1 +1,1 @@
-**Author(s)**:  Brian Nguyen, Erika Andrade
+**Author(s)**:  Erika Andrade
