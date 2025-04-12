@@ -27,6 +27,10 @@
 <details open>
 <summary><h2>Tasks</h2></summary>
 
+   [[Creating An Account|Creating-An-Account]]
+   [[Logging Into Account|Logging-In-Account]]
+   [[Change Account Information|Change-Account-Information]]
+   [[Debt Source Table Tasks|Debt-Source-Table-Tasks]]
    [[Budget Customization|Budget-Customization]]  
    [[Budget Visualization|Budget-Visualization]]
 </details>
