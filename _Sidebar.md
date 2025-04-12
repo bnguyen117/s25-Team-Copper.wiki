@@ -18,7 +18,7 @@
    [[What-If Analysis Form|What-If Analysis Form]]  
    [[What-If Report Generation|What-If-Report-Generation]]  
    [[What-If AI Chatbox|What-If-AI-Chatbox]]  
-   [[Rewards Page Processes|Rewards-Page-Processes]]
+   [[Rewards Page Processes|Rewards-Page-Processes]]  
    [[Community Page Processes|Community-Page-Processes]]  
 </details>
 
