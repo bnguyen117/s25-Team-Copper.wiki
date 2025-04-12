@@ -45,7 +45,7 @@
    [[Debt Transaction Table Tasks|Debt-Transaction-Table-Tasks]]  
    [[Financial Goal Table Tasks|Financial-Goal-Table-Tasks]]  
    [[Budget Customization|Budget-Customization]]  
-   [[Budget Visualization|Budget-Visualization]]
+   [[Budget Visualization|Budget-Visualization]]  
    [[Submit a What-If Analysis Form|Submit-What-If-Form]]  
    [[What-If Report Visualization|What-If-Report-Visualization]]  
    [[What-If Report AI Chat|What-If-Report-AI-Chat]]  
