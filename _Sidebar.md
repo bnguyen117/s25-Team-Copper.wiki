@@ -39,7 +39,7 @@
 <summary><h2>Tasks</h2></summary>
 
    [[Creating An Account|Creating-An-Account]]    
-   [[Logging Into Account|Logging-In-Account]]    
+   [[Logging Into Account|Logging-Into-Account]]    
    [[Change Account Information|Change-Account-Information]]   
    [[How To Use Financial Dashboard|How-To-Use-Financial-Dashboard]]   
    [[Debt Source Table Tasks|Debt-Source-Table-Tasks]]    
