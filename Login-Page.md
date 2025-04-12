@@ -11,7 +11,7 @@ Click the **Log in button** at the top to proceed.
 
 
 * Then, they will see the actual login page below.
-Users should supply a valid email and password for an existing account. 
+Users must supply a valid email and password for an existing account. 
 
 Click Log in.
 
