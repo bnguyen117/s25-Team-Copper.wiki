@@ -7,8 +7,18 @@
 <details open>
 <summary><h2>Processes</h2></summary>
 
+   [[User Login|User-Login]]  
+   [[Account Creation|Account-Creation]]  
+   [[Financial Dashboard Graphs|Financial-Dashboard-Graphs]]  
+   [[Debt Source|Debt-Source]]  
+   [[Debt Transactions|Debt-Transactions]]  
+   [[Financial Goal|Financial-Goal]]  
    [[Budget Creation|Budget-Creation]]  
    [[Budget Transactions|Budget-Transactions]]
+   [[What-If Analysis Form|What-If Analysis Form]]  
+   [[What-If Report Generation|What-If-Report-Generation]]  
+   [[What-If AI Chatbox|What-If-AI-Chatbox]]  
+   [[Rewards Page Process|Rewards-Page-Process]]
 </details>
 
 <details open>
@@ -29,8 +39,16 @@
 
    [[Creating An Account|Creating-An-Account]]    
    [[Logging Into Account|Logging-In-Account]]    
-   [[Change Account Information|Change-Account-Information]]    
+   [[Change Account Information|Change-Account-Information]]   
+   [[How To Use Financial Dashboard|How-To-Use-Financial-Dashboard]]   
    [[Debt Source Table Tasks|Debt-Source-Table-Tasks]]    
+   [[Debt Transaction Table Tasks|Debt-Transaction-Table-Tasks]]  
+   [[Financial Goal Table Tasks|Financial-Goal-Table-Tasks]]  
    [[Budget Customization|Budget-Customization]]  
    [[Budget Visualization|Budget-Visualization]]
+   [[Submit a What-If Analysis Form|Submit-What-If-Form]]  
+   [[What-If Report Visualization|What-If-Report-Visualization]]  
+   [[What-If Report AI Chat|What-If-Report-AI-Chat]]
+   [[Reward Page Instructions|Rewards-Instructions]]
+   [[Community Page Instructions|Community-Page-Instructions]]
 </details>
