@@ -40,14 +40,14 @@ The What-If Analysis form is the primary tool for creating custom financial scen
    
    ![what-if-6](https://github.com/user-attachments/assets/15942428-d453-475a-aca0-f9198d6893f1)
 
-## How to Read a Report
+## How to Read a Debt Analysis Report
 
 **Author(s):** Darrick Allen
 
-A **What-If Report** includes five sections to help you understand your financial scenario:
+A Debt Analysis **What-If Report** includes five sections to help you understand your financial scenario:
 
 ### Original Debt Details
-1. Review the original debt details including **Monthly Payment**, **Debt Amount**, and **Annual Interest rate**.
+1. Review the original debt details including **Monthly Payment**, **Debt Amount**, and **Annual Interest Rate**.
 
    ![what-if-7](https://github.com/user-attachments/assets/e01e0eba-4cae-4552-bdbc-ee66681ab10c)
 
@@ -58,12 +58,12 @@ A **What-If Report** includes five sections to help you understand your financia
 
    ![what-if-8](https://github.com/user-attachments/assets/3fc78a72-dc7f-49f7-acf3-ae57fb8fb411)
 
-### Repayment Timeline
+### Repayment Timeline Table
 3. View a table listing the **Month**, **Interest Paid**, **Principal Paid**, and **Remaining Balance** until the debt is fully repaid under your proposed monthly payment or annual interest rate.
 
    ![what-if-9](https://github.com/user-attachments/assets/40d0fd69-e7eb-4f4c-b3bc-48ae09f90e78)
 
-### Debt Repayment Timeline Chart
+### Repayment Timeline Chart
 4. Analyze a graph showing the debt's repayment timeline in months until full repayment. For debts over 36months, the graph displays years instead.
 
    ![what-if-10](https://github.com/user-attachments/assets/2c62426b-491d-4191-a6da-85b5959b3c5d)
