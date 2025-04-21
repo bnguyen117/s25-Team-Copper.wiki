@@ -81,8 +81,11 @@ A Debt Analysis **What-If Report** includes five sections to help you understand
    ![what-if-11](https://github.com/user-attachments/assets/39dd440f-dab2-4c26-8f86-e47f5ce4a3a9)
 
 ## What-If Report Table
+The **What-If Report Table** allows you to revisit your previously generated reports and ask questions to your personal AI financial assistant.
 
-Explain how users can interact with the What-If report table.
+![what-if-12](https://github.com/user-attachments/assets/b1cdba33-f691-4121-9ee4-0d498286775b)
+
+Here you can:
 - View previously generated reports
 - Delete previously generated reports
 - Use an AI chat assistant to analyze a report
