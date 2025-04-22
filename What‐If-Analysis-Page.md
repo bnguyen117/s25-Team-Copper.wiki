@@ -78,14 +78,15 @@ A Debt Analysis **What-If Report** includes five sections to help you understand
   - **Months Until Achieved:** The number of months until your goal is achieved under your proposed scenario.
   - **Goal Status:** Whether your goal is on track, delayed, or not possible under your proposed scenario.
 
-   ![what-if-11](https://github.com/user-attachments/assets/39dd440f-dab2-4c26-8f86-e47f5ce4a3a9)
+    ![what-if-11](https://github.com/user-attachments/assets/39dd440f-dab2-4c26-8f86-e47f5ce4a3a9)
 
 ## What-If Report Table
-The **What-If Report Table** allows you to revisit your previously generated reports and ask questions to your personal AI financial assistant.
+The **What-If Report Table** allows you to revisit your previously generated reports and ask questions to your personal AI financial assistant. You will find the table directly below the **What-If Analysis Form**.
 
 ![what-if-12](https://github.com/user-attachments/assets/b1cdba33-f691-4121-9ee4-0d498286775b)
 
-Here you can:
-- View previously generated reports
-- Delete previously generated reports
-- Use an AI chat assistant to analyze a report
+From the **What-If Report Table**, you can:
+### View Previously Generated Reports
+1. 
+### Delete previously generated reports
+### Use an AI chat assistant to analyze a report
