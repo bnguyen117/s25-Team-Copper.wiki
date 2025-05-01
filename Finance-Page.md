@@ -6,7 +6,7 @@ Tools for managing budget, debts, transactions, and goals with AI chatbot guidan
 
 ## Budget Management
 
-Explain how users can set, track, and manage their monthly budget.
+[Insert picture of create budget section]
 
 ## Debt Management
 
