@@ -1,35 +1,14 @@
 **Author(s)**:  Brian Nguyen
 
 This is the Registration Page Guide for CreditTrax!
+If you are here, this can mean that it is your first time using CreditTrax.  Welcome!
 
-This is the landing page the user will see when first accessing CreditTrax.
+[Insert picture of Registration Page]
 
-[Insert landing page]
+This is the page where you will create your account.  The name, email, password, and confirm password fields are required so you need to fill them in to make an account.  
 
-To navigate to the Registration Page, click "Registration".
+When you do register your account to CreditTrax, you will be sent to your Financial Dashboard page with tutorial flags.  
 
-[Insert close up of registration button with arrow]
+[Insert picture of Dashboard with tutorial]
 
-To create an account, fill in the following fields:
-* Name
-* Email
-* Password
-* Confirm Password
-Once you filled out all the fields, click "Register".
-
-[Insert picture of registration fields and arrow to register button]
-
-CreditTrax will direct you to your Financial Dashboard page with tutorial flags.  
-
-[Insert picture of financial dashboard with login flag]
-Happy budgeting!
-
-# If you already have an account...
-
-Click the "Already Registered?" link next to the Register button. 
-
-[Insert picture of registration field with arrow pointing to already registered button]
-
-You will be directed to the login page.
-
-[Insert picture of login page.]
+If you already registered an account, you can press the "Already registered?" button to take you to the login page.
