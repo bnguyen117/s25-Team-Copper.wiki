@@ -107,8 +107,47 @@ You can edit a transaction here.  It looks the same as the debt transaction crea
 
 ## Financial Goal Management
 
-Explain how users can set, track, and manage their financial goals.
+[Insert picture of financial goal table]
+
+You can manage your financial goals with this table here.  
+You can do and see the following:
+* Create a financial goal
+* View the goal and its details by clicking the drop-down arrow
+* Edit a financial goal
+* Delete a financial goal.  A pop-up window will appear asking for confirmation
+* Bulk-select multiple goals to delete them at the same time
+* Sort goals by target amount, current amount, priority, status, and achieve by date
+* Search for a goal
+
+### Financial Goal Creation Slider Window
+
+[insert picture of financial goal creation slider window]
+
+Here you can create a new financial goal.  
+The following fields are required as noted by the red asterisk:
+* Goal name
+* Target amount
+* Current amount
+* Priority
+* Achieve by date
+
+The following fields are optional:
+* Description
+
+Like the debt source and transaction table, you can create one goal and exit the window, or you can create one and then start making another goal.
+
+### Edit Financial Goal Slider Window
+
+[Insert edit goal slider window]
+
+Here you can edit an existing financial goal.  It looks like the creation window, but the information filled are shown in their respective fields.
 
 ## AI Budgeting Assistance
 
-Guide users on how to use the AI budgeting chatbot feature.
+[Insert picture of AI Budgeting assistance section with pre-defined questions and maybe generated responses]
+
+This is one of our innovative features:  The AI Budgeting assistant.
+
+You can ask it about your budget, debts, financial goals, or anything really in the message box.  
+
+You can ask it predefined questions for efficiency.  
