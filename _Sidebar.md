@@ -8,9 +8,9 @@
 <summary><h2>Processes</h2></summary>
 
    [[User Login|User-Login]]  
-   [[Account Creation|Account-Creation]]  
+   [[Account Management|Account-Management]]  
    [[Financial Dashboard Graphs|Financial-Dashboard-Graphs]]  
-   [[Debt Source|Debt-Source]]  
+   [[How To Manage Your Finances|How-To-Manage-Your-Finances]]  
    [[Debt Transactions|Debt-Transactions]]  
    [[Financial Goal|Financial-Goal]]  
    [[Budget Creation|Budget-Creation]]  
@@ -18,7 +18,7 @@
    [[What-If Analysis Form|What-If Analysis Form]]  
    [[What-If Report Generation|What-If-Report-Generation]]  
    [[What-If AI Chatbox|What-If-AI-Chatbox]]  
-   [[Rewards Page Processes|Rewards-Page-Processes]]  
+   [[How To Earn and See Your Rewards|How-To-Earn-and-See-Your-Rewards]]  
    [[Community Page Processes|Community-Page-Processes]]  
 </details>
 
