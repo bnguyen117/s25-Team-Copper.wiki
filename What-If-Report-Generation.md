@@ -1,6 +1,6 @@
 **Author(s)**:  Brian Nguyen, Darrick Allen
 
-# Generate A What-If Analysis Report
+# What-If Report Generation
 
 1. After filling out the **What-If Analysis** form, you can generate a report by clicking the button shown below:
    
