@@ -1,11 +1,11 @@
-**Author(s)**: Erika Andrade
+**Author(s)**: Erika Andrade, Brian Nguyen
 
 Welcome to the **Login Page** guide for CreditTrax!
 
 ***
 * Users will be directed to this page when first accessing the app.
 
-![landing page](https://i.ibb.co/G4f3Hn2m/1-1png.png)
+![landing page](https://github.com/user-attachments/assets/fd41bfd8-9f8f-4958-963a-994fde9d5d07)
 
 Click the **Log in button** at the top to proceed.
 
