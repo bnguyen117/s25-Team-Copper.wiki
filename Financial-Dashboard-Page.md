@@ -22,7 +22,7 @@ This donut chart shows your total income that month and the amount of money you 
 ![debt breakdown donut chart](https://github.com/user-attachments/assets/762821c7-4f0e-472e-bdf4-c848caf5f16a)
 
 This donut chart shows your debts and how much you owed for all your debt sources.  It will show/tell you the following things:
-* Propportional distribution of your debts by category
+* Proportional distribution of your debts by category
 * Legend telling you what each slice represents
 * The name, color, total amount owed, and percent amount you owed compared to all of your debts when you hover your mouse over a slice.
 
