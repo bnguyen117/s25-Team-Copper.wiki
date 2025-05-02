@@ -15,12 +15,12 @@
 A Debt Analysis **What-If Report** includes five sections to help you understand your financial scenario:
 
 ### Original Debt Details
-Review the original debt details including **Monthly Payment**, **Debt Amount**, and **Annual Interest Rate**.
+Review your original debt details including **Monthly Payment**, **Debt Amount**, and **Annual Interest Rate**.
 
    ![what-if-7](https://github.com/user-attachments/assets/e01e0eba-4cae-4552-bdbc-ee66681ab10c)
 
 ### New Payment or Rate Impact
-Check the impact of your proposed **Monthly Payment** or **Annual Interest Rate**, including:
+See the impact of your newly proposed **Monthly Payment** or **Annual Interest Rate**, including:
    - **Months Until Full Repayment:** The time to pay off the debt.
    - **Total Interest Paid:** The total interest cost under the proposed scenario.
 
@@ -32,7 +32,7 @@ View a table listing the **Month**, **Interest Paid**, **Principal Paid**, and *
    ![what-if-9](https://github.com/user-attachments/assets/40d0fd69-e7eb-4f4c-b3bc-48ae09f90e78)
 
 ### Repayment Timeline Chart
-Analyze a graph showing the debt's repayment timeline in months until full repayment. For debts over 36months, the graph displays years instead.
+Analyze a graph showing the debt's repayment timeline in months until full repayment. For debts over 36months, the graph displays in years.
 
    ![what-if-10](https://github.com/user-attachments/assets/2c62426b-491d-4191-a6da-85b5959b3c5d)
 
