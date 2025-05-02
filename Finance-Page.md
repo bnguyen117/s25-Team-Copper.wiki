@@ -4,11 +4,13 @@
 
 Tools for managing budget, debts, transactions, and goals with AI chatbot guidance.
 
+![finance page](https://github.com/user-attachments/assets/78a3948b-9d3c-4342-b8bd-27611adb75ec)
+
 ## Budget Management
 
 ### Budget Breakdown Bar Chart
 
-[Insert picture of budget breakdown bar chart]
+![budget bar chart](https://github.com/user-attachments/assets/395e41cf-4789-4f60-9fdd-7fca5e5d3089)
 
 This chart shows your income and your money broken down into needs, wants, and savings.  You will see the following components for the chart:
 * The income, needs, wants, and savings on the x-axis
@@ -17,7 +19,7 @@ This chart shows your income and your money broken down into needs, wants, and s
 
 ### Budget Creation Section
 
-[Insert picture of create budget section]
+![budget creation](https://github.com/user-attachments/assets/f9aa9993-bdde-44bd-8a27-4a16a62896f4)
 
 Here you can create your budget based on the income you inputted and the ratio you want to distribute your money towards your needs, wants, and savings.
 You will see:
@@ -30,9 +32,44 @@ You will see:
 * Your monthly income and budgeted needs, wants, and savings.
 * The ratio of where your money is budgeted for, so it takes out the guesswork. 
 
+## Transaction table
+
+![transaction table](https://github.com/user-attachments/assets/856df06f-96f2-4756-bb3d-ba9f7fc62ea7)
+
+Here you can see the transactions you have made to the your expense category and debts.  Let us be clear that we do not pull information from your bank accounts or from anywhere.  Any transactions posted are ones you have inputted yourself and thus we trust that you actually paid your debt or made the purchase outside of the app.  
+You will see and do the following in the table:
+* Post a new transaction
+* See the name of the transaction, type of expense (debt or other), expense category, amount paid, interest and principal paid (for debt), and date of transaction
+* Edit a transaction
+* Delete a transaction.  A pop-up window will appear asking for confirmation
+* Bulk-select multiple transactions to delete them at the same time
+* Sort transactions by any column in ascending or descending order
+* Filter transaction by any column
+* Search a transaction
+
+### Transaction Creation Slider Window
+
+![transaction creation](https://github.com/user-attachments/assets/49d8d24c-165f-466f-a9f7-e50e9730c7f3)
+
+Here you can put in information about your transaction and post it on CreditTrax.
+The following are required information to be filled in as noted by the red asterisk:
+* Transaction type
+* Category
+* Name
+* Amount
+* Transaction Date
+
+Like the debt source creation window, you can create one transaction and exit the window, or you can create one and start the process of making another transaction.
+
+### Edit Transaction Slider Window
+
+![transaction edit](https://github.com/user-attachments/assets/44d74937-3f79-4561-9d11-62d53afcac2f)
+
+You can edit a transaction here.  It looks the same as the transaction creation window, but the information you filled are shown in their respective fields.
+
 ## Debt Management
 
-[Insert picture of debt source table]
+![debt table](https://github.com/user-attachments/assets/c080f11e-7514-4134-9373-4b0f3c8e856e)
 
 Here you can manage your debt sources with this table.  You can do the following:  
 * Create a new debt source
@@ -45,7 +82,7 @@ Here you can manage your debt sources with this table.  You can do the following
 
 ### Debt Creation Slider Window
 
-[Insert picture of debt creation window]
+![debt creation](https://github.com/user-attachments/assets/8fee9311-371e-4b0a-bee4-a059eba4d0d5)
 
 Here is where you will create a debt source.  
 The following are required information to be filled, noted by the red asterisk:
@@ -65,86 +102,13 @@ You can also press the "create and create another" button to make the debt sourc
 
 ### Edit Debt Slider Window
 
-[Insert picture of edit debt window]
+![debt edit](https://github.com/user-attachments/assets/f4e9d059-677a-487d-b88b-a22c6403012d)
 
 Here you can edit a debt source.  The window looks the same as the debt creation window, but the information you filled in previously will be shown.   
 
-## Debt Transactions
-
-[Insert picture of debt transaction table] 
-
-Here you can see the transactions you have made to the debt source.  Let us be clear that we do not pull information from your bank accounts or from anywhere.  Any transactions posted are ones you have inputted yourself and thus we trust that you actually paid your debt outside of the app.  
-You will see and do the following in the table:
-* Post a new transaction to a debt source
-* See the name of the debt you paid to, the month, and the year you made the transaction
-* View details of a transaction by clicking the drop-down arrow
-* Edit a transaction
-* Delete a transaction.  A pop-up window will appear asking for confirmation
-* Bulk-select multiple transactions to delete them at the same time.
-* Sort transactions by amount paid, interest paid, principal paid, or transaction date in ascending or descending order.
-
-### Debt Transaction Creation Slider Window
-
-[Insert picture of debt transaction creation window]
-
-Here you can put in information about your debt payment and post it on CreditTrax.
-The following are required information to be filled in as noted by the red asterisk:
-* Debt source
-* Amount paid
-* Transaction type
-* Transaction date
-
-The following are optional fields:
-* Description
-
-Like the debt source creation window, you can create one debt transaction and exit the window, or you can create one and start the process of making another transaction.
-
-### Edit Debt Transaction Slider Window
-
-[Insert debt transaction edit window] 
-
-You can edit a transaction here.  It looks the same as the debt transaction creation window, but the information you filled are shown in their respective fields.
-
-## Financial Goal Management
-
-[Insert picture of financial goal table]
-
-You can manage your financial goals with this table here.  
-You can do and see the following:
-* Create a financial goal
-* View the goal and its details by clicking the drop-down arrow
-* Edit a financial goal
-* Delete a financial goal.  A pop-up window will appear asking for confirmation
-* Bulk-select multiple goals to delete them at the same time
-* Sort goals by target amount, current amount, priority, status, and achieve by date
-* Search for a goal
-
-### Financial Goal Creation Slider Window
-
-[insert picture of financial goal creation slider window]
-
-Here you can create a new financial goal.  
-The following fields are required as noted by the red asterisk:
-* Goal name
-* Target amount
-* Current amount
-* Priority
-* Achieve by date
-
-The following fields are optional:
-* Description
-
-Like the debt source and transaction table, you can create one goal and exit the window, or you can create one and then start making another goal.
-
-### Edit Financial Goal Slider Window
-
-[Insert edit goal slider window]
-
-Here you can edit an existing financial goal.  It looks like the creation window, but the information filled are shown in their respective fields.
-
 ## AI Budgeting Assistance
 
-[Insert picture of AI Budgeting assistance section with pre-defined questions and maybe generated responses]
+![AI budget assistant](https://github.com/user-attachments/assets/ff78d674-7c36-46bc-985a-d1385811a5ac)
 
 This is one of our innovative features:  The AI Budgeting assistant.
 
