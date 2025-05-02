@@ -38,7 +38,7 @@
    [[Change Account Information|Change-Account-Information]]   
    [[How To Use Financial Dashboard|How-To-Use-Financial-Dashboard]]   
    [[Debt Source Table Tasks|Debt-Source-Table-Tasks]]    
-   [[Debt Transaction Table Tasks|Debt-Transaction-Table-Tasks]]  
+   [[Transaction Table Tasks|Transaction-Table-Tasks]]  
    [[Financial Goal Table Tasks|Financial-Goal-Table-Tasks]]  
    [[Budget Customization|Budget-Customization]]  
    [[Budget Visualization|Budget-Visualization]]  
