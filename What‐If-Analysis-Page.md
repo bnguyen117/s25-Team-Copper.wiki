@@ -19,6 +19,14 @@
 
 ### View Previously Generated Reports
    
-![what-if-interface-3](https://github.com/user-attachments/assets/58a11edf-6cf4-4048-8cf8-04bc56324440)
+![what-if-interface-3](https://github.com/user-attachments/assets/ce40e9a3-2636-43ef-9557-cc99d91a7555)
+
+### Chat with AI Financial Assistant
+
+![what-if-interface-4](https://github.com/user-attachments/assets/ac003791-b308-4f64-8809-bcb3ad00652f)
+
+### Delete a Report
+
+![what-if-interface-5](https://github.com/user-attachments/assets/8e4fbabe-768f-429e-9c56-b12647a59017)
 
 ***
