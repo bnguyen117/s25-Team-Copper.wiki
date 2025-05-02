@@ -2,11 +2,11 @@
 
 This is your Financial Dashboard.  Here you will see a visualized summary of your budget, debts, goals, and rewards.
 
-[Insert picture of dashboard with income and budgeting and debt breakdown donut chart.]
+![dashboard](https://github.com/user-attachments/assets/fe22fdf2-7ecc-465e-9289-c19b7e959abb)
 
 # Income and Budgeting Donut Chart
 
-[Insert picture of budget donut chart]
+![budget donut chart](https://github.com/user-attachments/assets/1deeb4ee-a4a2-425b-9a57-fe45e8728f3d)
 
 This donut chart shows your total income that month and the amount of money you have spent.  It shows/tells you the following things:
 * Amount of money remaining to spend
@@ -19,7 +19,7 @@ This donut chart shows your total income that month and the amount of money you 
 
 # Debt Breakdown Donut Chart
 
-[Insert picture of debt donut chart]
+![debt breakdown donut chart](https://github.com/user-attachments/assets/762821c7-4f0e-472e-bdf4-c848caf5f16a)
 
 This donut chart shows your debts and how much you owed for all your debt sources.  It will show/tell you the following things:
 * Propportional distribution of your debts by category
@@ -28,7 +28,7 @@ This donut chart shows your debts and how much you owed for all your debt source
 
 # Debt Stats Bar Chart
 
-[Insert picture of debt stats bar chart]
+![debt stats bar chart](https://github.com/user-attachments/assets/43f4056b-81a2-4ff4-b10b-e7c743c8a21d)
 
 This bar chart shows similar data to your debt donut chart, but in bar format.  It shows your debts owed to each source by name.
 Here's what you will see:
@@ -38,29 +38,16 @@ Here's what you will see:
 
 # Rewards and Inspiration Section
 
-[Insert picture of rewards and inspiration]
+![rewards and inspiration](https://github.com/user-attachments/assets/ba090481-6ab8-485c-b001-59d356f46de5)
 
 Here you will see the number of badges you have earned and an inspirational quote.  You can also navigate to the rewards page by clicking the "View Rewards" button.
 
 # Goal Progress Section
 
-[Insert picture of goal progress section]
+![goal progress bar](https://github.com/user-attachments/assets/3300e7e7-93fd-4e3f-83c1-282f0ad21926)
 
 This is where you will see your progress on one of your Financial Goals.  You will see the following things:
 * Name of financial goal
 * Progress bar 
 * Percent Complete
 * "Edit Goals" button which will take you to the Finance Page when clicked
-
-# Debt Payment History Line Chart(s)
-
-[Insert picture of payment history chart]
-
-This chart shows you your payment history to your debts.  Each debt source has a chart of their own.  
-For each chart, you will see the following things:
-* A line chart with months in the x-axis and total amount owed in the y-axis
-* The month number/start point, name of debt source, and total amount owed when you hover over a point in the line chart
-* "Next Debt" button that shows the payment history chart for another debt source when clicked
-* Green yes button and red no button as responses to the question above.
-  * If you click "yes", then a point will be created for that month, representing that you paid for that month and amount owed will decrease.
-  * If you click "no", then a point will appear for the current month with amount owed staying the same, representing that you did not pay that month.
