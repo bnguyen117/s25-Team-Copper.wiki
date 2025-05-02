@@ -38,4 +38,26 @@ This guide will show you how to change your account information
 
 # How To Change Your Password
 
-To be implemented...
+![image](https://github.com/user-attachments/assets/44592385-d274-4b7a-bf28-3dd999d5c02d)
+
+1. Scroll down to "Update Password" section.
+
+2. Enter your current password.
+
+3. Enter your new password.
+
+4. Enter your new password again.
+
+5. Click "Save"
+
+# How to Delete Your Account
+
+![image](https://github.com/user-attachments/assets/c1ed1052-b195-4bc5-aee9-065f81b7d620)
+
+1. Scroll down to "Delete Account".
+
+2. Click "Delete Account".
+
+3. Enter your password.
+
+4. Click cancel.  Just kidding... Click "Delete" and we hope you come back :(
