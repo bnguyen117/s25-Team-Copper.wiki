@@ -27,6 +27,6 @@
 
 ### Delete a Report
 
-![what-if-interface-5](https://github.com/user-attachments/assets/8e4fbabe-768f-429e-9c56-b12647a59017)
+![what-if-interface-5](https://github.com/user-attachments/assets/b341d9c8-6a49-486c-95ec-5bcf6d661239)
 
 ***
