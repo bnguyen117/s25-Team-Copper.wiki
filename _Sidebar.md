@@ -7,14 +7,9 @@
 <details open>
 <summary><h2>Processes</h2></summary>
 
-   [[User Login|User-Login]]  
    [[Account Management|Account-Management]]  
    [[Financial Dashboard Graphs|Financial-Dashboard-Graphs]]  
    [[How To Manage Your Finances|How-To-Manage-Your-Finances]]  
-   [[Debt Transactions|Debt-Transactions]]  
-   [[Financial Goal|Financial-Goal]]  
-   [[Budget Creation|Budget-Creation]]  
-   [[Budget Transactions|Budget-Transactions]]  
    [[What-If Analysis Form|What-If Analysis Form]]  
    [[What-If Report Generation|What-If-Report-Generation]]  
    [[What-If AI Chatbox|What-If-AI-Chatbox]]  
