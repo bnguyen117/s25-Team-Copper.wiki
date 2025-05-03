@@ -1,4 +1,4 @@
-Author(s): Brian Ngyuen, Josh Martin
+Author(s): Brian Nguyen, Josh Martin
 
 # Welcome to CreditTrax
 > "Empowering young adults to strive for financial success."
