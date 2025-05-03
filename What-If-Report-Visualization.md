@@ -1,39 +1,33 @@
 **Author(s)**:  Brian Nguyen, Darrick Allen
 
-# What-If Report Generation
-
-After submitting the What-If Analysis form, The generated report will appear directly below the form as shown below.
-   
-   ![what-if-6](https://github.com/user-attachments/assets/15942428-d453-475a-aca0-f9198d6893f1)
-
-## How to Read a Debt Analysis Report
+# How to Read a Debt What-If Report
 
 A Debt Analysis **What-If Report** includes five sections to help you understand your financial scenario:
 
-### Original Debt Details
-Review your original debt details including **Monthly Payment**, **Debt Amount**, and **Annual Interest Rate**.
+## Step 1:
+Review your **Original Debt Details** including **Monthly Payment**, **Debt Amount**, and **Annual Interest Rate**.
 
    ![what-if-7](https://github.com/user-attachments/assets/e01e0eba-4cae-4552-bdbc-ee66681ab10c)
 
-### New Payment or Rate Impact
+## Step 2:
 See the impact of your newly proposed **Monthly Payment** or **Annual Interest Rate**, including:
    - **Months Until Full Repayment:** The time to pay off the debt.
    - **Total Interest Paid:** The total interest cost under the proposed scenario.
 
    ![what-if-8](https://github.com/user-attachments/assets/3fc78a72-dc7f-49f7-acf3-ae57fb8fb411)
 
-### Repayment Timeline Table
-View a table listing the **Month**, **Interest Paid**, **Principal Paid**, and **Remaining Balance** until the debt is fully repaid under your proposed monthly payment or annual interest rate.
+## Step 3:
+View your **Repayment Timeline Table** where each row displays the **Month**, **Interest Paid**, **Principal Paid**, and **Remaining Balance** until the debt is fully repaid under the new monthly payment or annual interest rate.
 
    ![what-if-9](https://github.com/user-attachments/assets/40d0fd69-e7eb-4f4c-b3bc-48ae09f90e78)
 
-### Repayment Timeline Chart
-Analyze a graph showing the debt's repayment timeline in months until full repayment. For debts over 36months, the graph displays in years.
+## Step 4:
+Analyze a **Repayment Timeline Chart** which displays your debt's repayment timeline in months until full repayment. For debts over 36months, the graph displays in years.
 
    ![what-if-10](https://github.com/user-attachments/assets/2c62426b-491d-4191-a6da-85b5959b3c5d)
 
-### Goal Impact
-If a financial goal was selected, review its details, including:
+## Step 5 (Optional):
+If a financial goal was selected, review the impact your scenario will have on it, including:
   - **Goal:** The name of your selected goal.
   - **Target Amount:** The target amount you are saving up towards.
   - **Current Amount:** The current amount you have saved up to this point.
