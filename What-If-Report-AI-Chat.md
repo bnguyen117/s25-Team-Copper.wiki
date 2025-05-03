@@ -14,7 +14,7 @@ Click the Actions button in the table for a previously generated report.
 ![what-if-12](https://github.com/user-attachments/assets/b1cdba33-f691-4121-9ee4-0d498286775b)
 
 ## Step 3:
-Select Chat with AI and input your message into the input field.
+Select **Chat with AI** and input your message into the input field.
 
 ![what-if-interface-4](https://github.com/user-attachments/assets/46aeddd2-d69c-419e-9675-1427b7244eac)
 
