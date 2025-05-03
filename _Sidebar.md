@@ -2,7 +2,7 @@
    [[Home]]  
    [[Table of Contents|Table-of-Contents]]  
    [[Glossary and Definitions|Glossary-and-Definitions]]  
-   [[References|References]]
+   [[References|References]]  
    [[Team Members|Team-Members]]
 
 <details open>
