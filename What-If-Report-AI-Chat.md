@@ -4,7 +4,7 @@
 CretitTrax allows you to talk with a personal AI financial assistant which has access to your current financial state and data on any previously generated What-If reports. You can access this feature through the **What-If Report Table**.
 
 ## Step 1:
-Locate the **What-If Report Table** on the What-If Analysis page of the app.
+Locate the **What-If Report Table** or **Savings What-If Report Table** on the What-If Analysis page of the app.
 
 ![what-if-interface-6](https://github.com/user-attachments/assets/eca17d73-0eed-48e0-a39e-ce5c34ddd556)
 
