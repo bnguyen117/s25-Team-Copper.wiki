@@ -42,6 +42,6 @@
    [[Submit a What-If Analysis Form|Submit-What-If-Form]]  
    [[What-If Report Visualization|What-If-Report-Visualization]]  
    [[What-If Report AI Chat|What-If-Report-AI-Chat]]  
-   [[Reward Page Instructions|Rewards-Instructions]]  
+   [[How To Earn and See Your Rewards|How-To-Earn-and-See-Your-Rewards]]  
    [[Community Page Instructions|Community-Page-Instructions]]  
 </details>
