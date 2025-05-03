@@ -11,7 +11,6 @@
    [[Financial Dashboard Graphs|Financial-Dashboard-Graphs]]  
    [[How To Manage Your Finances|How-To-Manage-Your-Finances]]  
    [[How to Use the What-If Analysis|How-to-Use-the-What-If-Analysis]]    
-   [[How To Earn and See Your Rewards|How-To-Earn-and-See-Your-Rewards]]  
    [[Community Page Processes|Community-Page-Processes]]  
 </details>
 
