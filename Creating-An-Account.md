@@ -30,7 +30,7 @@ Example:
 
 ### Requirements
 * All fields must be filled out
-* A valid email address must be formatted XXXXX@YYYY.ZZZ - Example: test@example.com
+* A valid email address must be formatted ```XXXXX@YYYY.ZZZ``` - Example: ```test@example.com```
 * A valid password must be at least 8 characters long.
 * A password and the password confirmation must match.
 
