@@ -6,7 +6,7 @@ The What-If Analysis form is the primary tool for creating custom financial scen
 
 ## Step 1:
 
-Locate the Form: at the top of the **What-If Analysis** page
+Locate the Form at the top of the **What-If Analysis** page
 
 ![what-if-2](https://github.com/user-attachments/assets/deb459d2-c1e8-40c6-a75a-7e3433c8043a)
 
