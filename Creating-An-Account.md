@@ -34,7 +34,7 @@ Example:
 * A valid password must be at least 8 characters long.
 * A password and the password confirmation must match.
 
-Any errors in account creation will result in an error message being provided to describe why an account could not be created. Click [here]() to look up the error and its resolution to continue with account creation.
+Any errors in account creation will result in an error message being provided to describe why an account could not be created. Click [[here|Creating-An-Account#error-messages-and-resolutions]] to look up the error and its resolution to continue with account creation.
 
 # Error Messages and Resolutions
 ## Please Fill Out This Field
