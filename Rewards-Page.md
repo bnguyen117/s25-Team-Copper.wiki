@@ -1,6 +1,14 @@
 **Author(s)**: Erika Andrade, Brian Nguyen
 
-This section will focus on the **Rewards Page** features.
+This is your **Rewards Page**. In here, you'll see the badges you've acquired and the goals you've set.
+
+## Achievements Section
+![440087297-cc06effb-d68a-4e0e-8791-fc3931745270](https://github.com/user-attachments/assets/742029a9-5540-4d0d-b94d-6f9cfac158e4)
+
+This is what the section will look like if you haven't acquired any badges.
+
+
+
 
 ## Financial Goal Management
 
