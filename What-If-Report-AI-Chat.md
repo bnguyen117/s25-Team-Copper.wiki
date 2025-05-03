@@ -9,6 +9,15 @@ The **What-If Report Table** allows you to revisit your previously generated rep
 ![what-if-12](https://github.com/user-attachments/assets/b1cdba33-f691-4121-9ee4-0d498286775b)
 
 From the **What-If Report Table**, you can:
-- View Previously Generated Reports
--  Delete previously generated reports
--  Use an AI chat assistant to analyze a report
+
+### View Previously Generated Reports
+
+![what-if-interface-3](https://github.com/user-attachments/assets/30a67d41-962c-4e60-bc8e-935f12ed87ed)
+
+### Use an AI chat assistant to analyze a report
+
+![what-if-interface-4](https://github.com/user-attachments/assets/016d6311-b81f-4b27-abfc-f8dc659eb282)
+
+### Delete previously generated reports
+
+![what-if-interface-5](https://github.com/user-attachments/assets/cdda960d-420a-4d9f-89ca-66c597adcae8)
