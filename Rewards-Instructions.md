@@ -1,6 +1,6 @@
 **Author(s)**: Erika Andrade, Darrick Allen
 
-CreditTrax provides user's with rewards for good financial habits in the form of badges. Follow these steps to receive and view your first bade.
+CreditTrax provides user's with rewards for good financial habits in the form of badges. Follow these steps to receive and view your first badge.
 
 ## Step 1:
 As a new user, visit the Rewards page to see the location where your badges are stored.
