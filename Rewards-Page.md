@@ -8,7 +8,7 @@ This is your **Rewards Page**. In here, you'll see the badges you've acquired an
 This is the default view of what it will look like if you haven't acquired any badges.
 
 
-Once a new badge is acquired, it will appear in this section and be clickable. It shows the badge name and description.
+Once a new badge is acquired, it will appear in this section and be clickable. It shows the **badge name** and **description**.
 
 ![440088055-6ee1e63d-0d6d-4d03-88b0-3c4414d44741](https://github.com/user-attachments/assets/810a2a45-c853-4d24-b424-4369fa0913e4)
 
