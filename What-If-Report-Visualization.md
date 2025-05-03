@@ -10,21 +10,21 @@ Review your **Original Debt Details** including **Monthly Payment**, **Debt Amou
    ![what-if-7](https://github.com/user-attachments/assets/e01e0eba-4cae-4552-bdbc-ee66681ab10c)
 
 ## Step 2:
-See the impact of your newly proposed **Monthly Payment** or **Annual Interest Rate**, including:
+Review the impact of your newly proposed **Monthly Payment** or **Annual Interest Rate**, including:
    - **Months Until Full Repayment:** The time to pay off the debt.
    - **Total Interest Paid:** The total interest cost under the proposed scenario.
 
    ![what-if-8](https://github.com/user-attachments/assets/3fc78a72-dc7f-49f7-acf3-ae57fb8fb411)
 
 ## Step 3:
-View your **Repayment Timeline Table** where each row displays the **Month**, **Interest Paid**, **Principal Paid**, and **Remaining Balance** until the debt is fully repaid under the new monthly payment or annual interest rate.
+Review your **Repayment Timeline Table** where each row displays the **Month**, **Interest Paid**, **Principal Paid**, and **Remaining Balance** until the debt is fully repaid under your new monthly payment or annual interest rate.
 
    ![what-if-9](https://github.com/user-attachments/assets/40d0fd69-e7eb-4f4c-b3bc-48ae09f90e78)
 
 ## Step 4:
-Analyze a **Repayment Timeline Chart** which displays your debt's repayment timeline in months until full repayment. For debts over 36months, the graph displays in years.
+Review a **Repayment Timeline Chart** which displays your debt's repayment timeline in months. For debts over 36months, the graph displays in years.
 
-   ![what-if-10](https://github.com/user-attachments/assets/2c62426b-491d-4191-a6da-85b5959b3c5d)
+![what-if-10](https://github.com/user-attachments/assets/2c62426b-491d-4191-a6da-85b5959b3c5d)
 
 ## Step 5 (Optional):
 If a financial goal was selected, review the impact your scenario will have on it, including:
