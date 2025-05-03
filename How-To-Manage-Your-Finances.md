@@ -23,3 +23,16 @@ Once a user enters their monthly income on the finance page, they are able to se
 1. **Prioritize Wants** - 50% Needs, 40% Wants, 10% Savings
 1. **Prioritize Savings** - 50% Needs, 10% Wants, 40% Savings
 
+# Debt Creation
+CreditTrax records recurring monthly expenses as **Debts**. These recurring expenses can include things such as auto loan payments, housing payments, credit card payments, student loan payments, etc.
+
+Tracking these debts is done through the **Debts** field in the Finance page. The user selects "Add New" on the Debts table and enters the debt's information for tracking.
+
+The minimum payments of these debts are then collectively totaled and tracked as payments under the Needs category of the Budget to ensure the user is able to stay on budget with payments.
+
+# Expense Tracking
+CreditTrax records one-time payments as **Transactions**. These are single payments that can accumulate throughout a month, such as grocery shopping, gas station payments, eating out at a restaurant, etc.
+
+Tracking these transactions is done through the **Transactions** field on the the Finance page. The user selects "Add New" on the Transaction table and enters the transaction's information for tracking.
+
+These transactions are tracked and classified under their selected Budget categories, as entered by the user.
