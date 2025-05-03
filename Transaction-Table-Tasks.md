@@ -34,7 +34,7 @@
 
 3. Click "Save".
 
-# 5. How To Delete a Transaction
+# 4. How To Delete a Transaction
 
 ![image](https://github.com/user-attachments/assets/91463d53-a96e-4814-83bd-f0cf01f32231)
 
@@ -50,13 +50,13 @@
 
 3. You can delete multiple transaction by clicking the square selector next to the name, click bulk action, and click "delete selected".
 
-# 6. How To Sort Your Transaction
+# 5. How To Sort Your Transaction
 
 ![image](https://github.com/user-attachments/assets/baf0e053-df88-4709-b264-a45e90f4e2cf)
 
 1. Click the drop-down arrow by a column you want to sort the table by.
 
-# 7. How to Search a Transaction
+# 6. How to Search a Transaction
 
 ![image](https://github.com/user-attachments/assets/7876a4a9-0e1a-4035-8c19-bf1b9cceb247)
 
