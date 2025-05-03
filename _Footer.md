@@ -1,1 +1,1 @@
-ODU CS411W - Spring 2025 - Team Copper
+This page helps you set up and customize your budget in CreditTrax. You’ll define your income, choose a budgeting strategy, and prepare for smarter financial tracking.
