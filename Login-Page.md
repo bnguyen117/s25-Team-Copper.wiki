@@ -5,7 +5,7 @@ Welcome to the **Login Page** guide for CreditTrax!
 ***
 * Users will be directed to this page when first accessing the app.
 
-![landing page](https://github.com/user-attachments/assets/fd41bfd8-9f8f-4958-963a-994fde9d5d07)
+![landing page](https://github.com/user-attachments/assets/abd2ab75-5398-493d-a6f5-b3875620367c)
 
 Click the **Log in button** at the top to proceed.
 
