@@ -1,4 +1,4 @@
-**Author(s)**: Erika Andrade
+**Author(s)**: Erika Andrade, Brian Nguyen
 
 This section will focus on the **Rewards Page** features.
 
