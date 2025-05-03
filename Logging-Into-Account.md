@@ -18,4 +18,7 @@ Inside of the form, fill in the credentials you used when registering your accou
 
 ![login-3](https://github.com/user-attachments/assets/0ba39ef3-cd90-482e-9ced-8ae036dca310)
 
+## Step 4:
+Click the login button to login to your account.
 
+![login-4](https://github.com/user-attachments/assets/ffb61910-c2ab-4ed0-bbcd-f2b1a4a6f5b3)
