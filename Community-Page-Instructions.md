@@ -1,4 +1,5 @@
 **Author(s)**:  Indumathi Monson
+
 The Community Page is where users can interact with their friends, view and manage groups, and access friend requests. This is the social hub of the application. Users can explore public groups, search for new friends, accept/decline friend requests, and create or join groups.
 
 **Features Covered**
