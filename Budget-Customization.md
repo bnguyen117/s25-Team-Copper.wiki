@@ -1,4 +1,4 @@
-**Author(s):** Josh Martin, Smit Dalia
+**Author(s):** Josh Martin, Smit Dalia, Brian Nguyen
 
 This page helps you set up and customize your budget in CreditTrax. You’ll define your income, choose a budgeting strategy, and prepare for smarter financial tracking.
 
@@ -9,6 +9,8 @@ Your income is the foundation for building your budget. Once entered, it enables
 ## How to Add Income
 Enter your monthly income in the provided input field
 Income can be updated any time if your financial situation changes
+
+![income](https://github.com/user-attachments/assets/6c94adc6-5f4d-4a3e-b6a8-85fd41c36621)
 
 # Choose a Budget Type
 After entering your income, you’ll be asked to choose one of four budgeting types. Each strategy allocates your income differently across needs, wants, and savings.
@@ -44,6 +46,9 @@ After entering your income, you’ll be asked to choose one of four budgeting ty
 Your selection automatically sets the budget allocations and affects how future transactions are categorized.
 
 # 3. AI Budgeting Assistant (Optional)
+
+![budget-ai](https://github.com/user-attachments/assets/34c2f568-0050-4f7f-b33c-645d24223076)
+
 Once your budget is created, you can chat with Budget Bot, the built-in AI assistant, for guidance.
 
 ## What You Can Ask
