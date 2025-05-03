@@ -10,9 +10,7 @@
    [[Account Management|Account-Management]]  
    [[Financial Dashboard Graphs|Financial-Dashboard-Graphs]]  
    [[How To Manage Your Finances|How-To-Manage-Your-Finances]]  
-   [[What-If Analysis Form|What-If Analysis Form]]  
-   [[What-If Report Generation|What-If-Report-Generation]]  
-   [[What-If AI Chatbox|What-If-AI-Chatbox]]  
+   [[How to Use the What-If Analysis|How-to-Use-the-What-If-Analysis]]    
    [[How To Earn and See Your Rewards|How-To-Earn-and-See-Your-Rewards]]  
    [[Community Page Processes|Community-Page-Processes]]  
 </details>
