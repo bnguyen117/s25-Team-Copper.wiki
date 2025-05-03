@@ -2,6 +2,9 @@
 
 This page shows how to visualize and manage your budget using the CreditTrax tools. With charts, summaries, and a smart transaction tracker, you can stay on top of your financial plan.
 
+***
+
+
 **1. Budget Bar Chart**
 
 ![Capture1](https://github.com/user-attachments/assets/abf2dd61-290d-436b-862e-39cf0a234103)
@@ -13,6 +16,9 @@ Visually displays your current budget allocations and how much you’ve spent in
 Appears after income is entered
 Displays Needs, Wants, and Savings as colored segments
 Updates dynamically as you log transactions
+
+***
+
 
 **2. Budget Type Visuals**
 Each budget type affects how the chart looks and how your income is distributed. Here’s what each setup looks like:
@@ -37,6 +43,9 @@ Each budget type affects how the chart looks and how your income is distributed.
 
 ![Capture5](https://github.com/user-attachments/assets/18a72d8f-329b-4111-b92c-da2706f9090e)
 
+
+***
+
 **3. Expense Tracking**
 
 **Purpose:**
@@ -47,6 +56,8 @@ Track where your money goes each month. You can log purchases like food, utiliti
 ![capture9](https://github.com/user-attachments/assets/d3a2f415-994f-4189-9ddd-e47cdfbe1dbd)
 
 ![Capture7](https://github.com/user-attachments/assets/b607eaf6-6cd9-41f7-86bf-9172daf42927)
+
+***
 
 **4. Budget Bot – AI Assistant:**
 
