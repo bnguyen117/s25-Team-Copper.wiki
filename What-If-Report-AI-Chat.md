@@ -3,21 +3,23 @@
 # What-If AI Chatbot
 CretitTrax allows you to talk with a personal AI financial assistant which has access to your current financial state and data on any previously generated What-If reports. You can access this feature through the **What-If Report Table**.
 
-## What-If Report Table
-The **What-If Report Table** allows you to revisit your previously generated reports and ask questions to your personal AI financial assistant. You will find the table directly below the **What-If Analysis Form**.
+## Step 1:
+Locate the **What-If Report Table** on the What-If Analysis page of the app.
+
+![what-if-interface-6](https://github.com/user-attachments/assets/eca17d73-0eed-48e0-a39e-ce5c34ddd556)
+
+## Step 2:
+Click the Actions button in the table for a previously generated report.
 
 ![what-if-12](https://github.com/user-attachments/assets/b1cdba33-f691-4121-9ee4-0d498286775b)
 
-From the **What-If Report Table**, you can:
+## Step 3:
+Select Chat with AI and input your message into the input field.
+![what-if-interface-4](https://github.com/user-attachments/assets/5694f843-ff1a-4413-8034-11f294ad0d02)
 
-### View Previously Generated Reports
+## Step 4 (Optional):
+Click the **Quick Questions** button to select from a list of pre-defined questions.
 
-![what-if-interface-3](https://github.com/user-attachments/assets/30a67d41-962c-4e60-bc8e-935f12ed87ed)
+![what-if-interface-7](https://github.com/user-attachments/assets/39231347-3f1b-4c0b-92ba-b56f78895256)
 
-### Use an AI chat assistant to analyze a report
 
-![what-if-interface-4](https://github.com/user-attachments/assets/016d6311-b81f-4b27-abfc-f8dc659eb282)
-
-### Delete previously generated reports
-
-![what-if-interface-5](https://github.com/user-attachments/assets/cdda960d-420a-4d9f-89ca-66c597adcae8)
