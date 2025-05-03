@@ -1,15 +1,21 @@
-**Author(s)**:  Brian Nguyen
+**Author(s)**:  Brian Nguyen, Josh Martin
 
-1. You can register an account to your email.  
+# Account Registration
+Account Registration is created using an email address entered by the user, along with their names and a selected password. The user's name and email address are visible to other users in the Community page, but passwords remain private for account security.
 
-After you have created your account, you can begin to interact with the app.  Here are some things you can do to manage your account:  
+# Account Management
+Once a user's account has been created, they will be directed to the app Dashboard page to being using the app. New accounts will be greeted with a brief tutorial on how to use CreditTrax, while established accounts will simply see their financial information displayed.
 
-1. Login/Logout of your account.
+Accounts can be managed after creation by clicking on the display name in the upper-right corner and clicking "Profile" in the menu.
 
-2. Upload a profile picture.
+The Profile Page will allow users to do the following:
+* Edit Display Name
+* Edit Full Name
+* Update email address
+* Enter Date of Birth
+* Upload User Avatar
+* Change Password
+* Delete Account
 
-3. Update profile information such as your display name, full name, email, birthdate, etc.
-
-4. Update your password.
-
-5. Delete your account.
+# Logging Out
+To log out of their account, a user simply has to click their display name in the upper-right corner and click ```Logout```
