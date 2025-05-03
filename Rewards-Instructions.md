@@ -3,7 +3,7 @@
 CreditTrax provides user's with rewards for good financial habits in the form of badges. Follow these steps to receive and view your first badge.
 
 ## Step 1:
-As a new user, visit the Rewards page to see the location where your badges are stored.
+As a new user, visit the **Rewards** page to see the location where your badges will appear.
 
 ![rewards-1](https://github.com/user-attachments/assets/cc06effb-d68a-4e0e-8791-fc3931745270)
 
