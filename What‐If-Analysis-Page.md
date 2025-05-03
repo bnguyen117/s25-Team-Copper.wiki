@@ -8,25 +8,11 @@
   ![what-if-interface-1](https://github.com/user-attachments/assets/08ccfec2-8493-4767-82ae-79a6190e696e)
 
 ### Data Input
-  Here you input the required information to generate your report.
+  After choosing an analysis type, you can input the required information to generate your report here.
 
   ![what-if-interface-2](https://github.com/user-attachments/assets/98d7638d-d801-4146-a610-26502d208bac)
 ***
 ## What-If Report Table
-  Here you can manage all of your previously generated reports
+  Here you can view and manage all of your previously generated reports.
 
   ![what-if-12](https://github.com/user-attachments/assets/b1cdba33-f691-4121-9ee4-0d498286775b)
-
-### View Previously Generated Reports
-   
-![what-if-interface-3](https://github.com/user-attachments/assets/ce40e9a3-2636-43ef-9557-cc99d91a7555)
-
-### Chat with AI Financial Assistant
-
-![what-if-interface-4](https://github.com/user-attachments/assets/ac003791-b308-4f64-8809-bcb3ad00652f)
-
-### Delete a Report
-
-![what-if-interface-5](https://github.com/user-attachments/assets/b341d9c8-6a49-486c-95ec-5bcf6d661239)
-
-***
