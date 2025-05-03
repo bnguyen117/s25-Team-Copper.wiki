@@ -5,9 +5,11 @@ After creating an account with CreditTrax, follow these steps to log in.
 ## Step 1:
 Navigate to the homepage of the app
  
-![login-1](https://github.com/user-attachments/assets/4790fc75-5701-4ae4-b71d-e5b2b3caa7f0)
+![login-1](https://github.com/user-attachments/assets/f0bf7729-a742-4e3b-a434-6e50420c243d)
+
 
 ## Step 2:
 Click the login link in the top right of the screen.
 
-![login-2](https://github.com/user-attachments/assets/b9fe0f82-3fd4-426e-9d34-52253fd15d01)
+![login-2](https://github.com/user-attachments/assets/d3f87133-a6fd-4e66-8e90-1c6355246204)
+
