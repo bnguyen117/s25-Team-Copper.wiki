@@ -65,4 +65,4 @@ This message appears when passwords shorter than 8 characters are entered into t
 
 > ![create9](https://github.com/user-attachments/assets/a1aad4b8-4b7a-463a-aaab-9493281356cb)
 
-This message appears when the entries in the ```Password``` and ```Confirm Password``` fields doe not match. Be sure that both fields have the exact same entries, and remember that passwords are case-sensitive.
+This message appears when the entries in the ```Password``` and ```Confirm Password``` fields do not match. Be sure that both fields have the exact same entries, and remember that passwords are case-sensitive.
